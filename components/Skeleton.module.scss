@@ -1,0 +1,42 @@
+.card {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+  padding: 12px;
+}
+
+.image,
+.line,
+.short,
+.button {
+  border-radius: 8px;
+  background: linear-gradient(90deg, var(--surface-2), var(--line), var(--surface-2));
+  background-size: 200% 100%;
+  animation: pulse 1.2s infinite;
+}
+
+.image {
+  aspect-ratio: 4 / 3;
+}
+
+.line {
+  height: 18px;
+  margin-top: 14px;
+}
+
+.short {
+  width: 58%;
+  height: 18px;
+  margin-top: 10px;
+}
+
+.button {
+  height: 42px;
+  margin-top: 16px;
+}
+
+@keyframes pulse {
+  to {
+    background-position: -200% 0;
+  }
+}
